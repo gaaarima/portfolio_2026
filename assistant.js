@@ -140,7 +140,7 @@
     { k: ["zion", "poster", "map", "digital design", "illustration"], a: "The Zion National Park poster is an illustrated map with trails, river, landmarks and a map key, made in Adobe Illustrator.", link: ARTLINK },
     { k: ["teesa", "jewelry brand", "brand", "newari", "heritage"], a: "Garima is building Teesa, a jewelry brand rooted in Nepali heritage and Newari craftsmanship." },
     { k: ["accessib", "wcag", "a11y", "screen reader", "inclusive", "contrast", "alt text"], a: "Accessibility runs through the work: strong contrast, icons plus labels, alt text, skip links, visible focus, 44px touch targets and reduced-motion support." },
-    { k: ["this site", "this website", "portfolio site", "built this", "made this", "how was this"], a: "Garima designed and built this portfolio by hand in HTML, CSS and JavaScript, hosted on GitHub Pages. The palette is cobalt blue #0C45B0 with terracotta #7A3E26 and a red accent #891229, set in Fraunces and Plus Jakarta Sans." },
+    { k: ["this site", "this website", "portfolio site", "built this", "made this", "how was this"], a: "Garima designed and built this portfolio by hand in HTML, CSS and JavaScript, hosted on GitHub Pages. The palette is cobalt blue #0C45B0 with deep cobalt #082F7C, cool neutrals and a small crimson accent #B0172F, set in Fraunces and Plus Jakarta Sans." },
     { k: ["where", "location", "located", "based", "live", "bay area", "california", "city"], a: "Garima is based in the Bay Area, California." },
     { k: ["language", "speak", "nepali"], a: "Garima's work often serves Nepali communities, from NWGN-CA in the Bay Area to Rabina Beauty Parlor in Kathmandu. For anything else, email " + EMAIL + "." }
   ];

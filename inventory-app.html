@@ -10,12 +10,16 @@
   <meta property="og:site_name" content="Garima Shrestha" />
   <meta property="og:title" content="Inventory App — Google UX Capstone · Garima Shrestha" />
   <meta property="og:description" content="Part 1 of 2: my Google UX capstone. An inventory app for restaurant managers, from interviews to usability-tested prototype." />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://gaaarima.github.io/portfolio_2026/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Garima Shrestha, UX/UI and product designer: I design and build tools people use every week." />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
-  <link rel="stylesheet" href="case-behance.css?v=12" />
+  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="case-behance.css?v=18" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" media="(prefers-color-scheme: light)" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64-white.png" media="(prefers-color-scheme: dark)" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -48,6 +52,7 @@
           <div class="snapshot__cell"><div class="snapshot__k">Tools</div><div class="snapshot__v">Figma, Illustrator</div></div>
           <div class="snapshot__cell"><div class="snapshot__k">Deliverables</div><div class="snapshot__v">Wireframes, prototypes, 2 usability studies</div></div>
         </div>
+        <div class="bp-cover__cta reveal" data-delay="2"><a href="https://www.figma.com/design/SWznY3ZKtLvxzbPuDaISL3/Inventory-app?t=EHQgOgSxjLslM8pS-1" class="btn" target="_blank" rel="noopener">Try the Figma prototype <span class="arrow">↗</span></a></div>
       </div>
       <div class="bp-cover__phones reveal" data-delay="1" aria-hidden="true">
         <figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-scanner.png?v=2" alt="" loading="lazy" /></div></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-home.png?v=2" alt="" loading="lazy" /></div></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-veg.png?v=2" alt="" loading="lazy" /></div></figure>
@@ -77,7 +82,7 @@
       <div class="bp-flow reveal" tabindex="0" aria-label="User flow chart, scroll horizontally on small screens">
         <svg viewBox="0 0 1000 330" role="img" aria-labelledby="flowT">
           <title id="flowT">User flow: open the app, see live counts on the home screen, choose add or subtract, scan the item, confirm, and the stock updates. From home you can also open the menu for items, alerts and profile. A low-stock alert asks whether to add the item to the order list.</title>
-          <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15110F"/></marker></defs>
+          <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14161C"/></marker></defs>
           <g font-family="Plus Jakarta Sans, sans-serif" font-size="14" text-anchor="middle">
             <g class="n"><rect x="10" y="40" width="120" height="48" rx="24"/><text x="70" y="69">Open app</text></g>
             <g class="n n--b"><rect x="170" y="40" width="140" height="48" rx="10"/><text x="240" y="62">Home</text><text x="240" y="79" font-size="11">live stock counts</text></g>
@@ -85,7 +90,7 @@
             <g class="n"><rect x="530" y="40" width="120" height="48" rx="10"/><text x="590" y="69">Scan item</text></g>
             <g class="d"><path d="M745 22 L800 64 L745 106 L690 64 Z"/><text x="745" y="69" font-size="12">Confirm?</text></g>
             <g class="n n--g"><rect x="840" y="40" width="150" height="48" rx="24"/><text x="915" y="69">Stock updated</text></g>
-            <g fill="none" stroke="#15110F" stroke-width="1.6" marker-end="url(#ar)">
+            <g fill="none" stroke="#14161C" stroke-width="1.6" marker-end="url(#ar)">
               <path d="M130 64H168"/><path d="M310 64H348"/><path d="M490 64H528"/><path d="M650 64H688"/><path d="M800 64H838"/>
               <path d="M745 106V140H590V90"/>
               <path d="M240 88V190"/><path d="M240 214H330"/><path d="M240 214V290H330"/>
@@ -135,9 +140,30 @@
         <div class="bp-round"><b>Round 1 · lo-fi</b><p>Users wanted a clearer flow with a back button, easier scanning and an organised item list.</p></div>
         <div class="bp-round"><b>Round 2 · hi-fi</b><p>Users wanted a tabulated item list, icons for quick access and more information on the home screen.</p></div>
       </div>
+      <div class="bp-changes reveal">
+        <h3>What testing changed</h3>
+        <ul>
+          <li><b>Round 1:</b> people lost their way <span aria-hidden="true">→</span> a back button on every screen.</li>
+          <li><b>Round 1:</b> scanning felt slow <span aria-hidden="true">→</span> one-tap scan from home, with manual entry as a backup.</li>
+          <li><b>Round 1:</b> the item list was hard to scan <span aria-hidden="true">→</span> items grouped into category lists.</li>
+          <li><b>Round 2:</b> people asked for a table <span aria-hidden="true">→</span> a tabulated stock list.</li>
+          <li><b>Round 2:</b> people wanted quicker access <span aria-hidden="true">→</span> icons with text labels.</li>
+          <li><b>Round 2:</b> the home screen felt thin <span aria-hidden="true">→</span> home now answers “what do I need to order?” at a glance.</li>
+        </ul>
+      </div>
       <div class="bp-ba reveal">
         <div class="bp-ba__row"><span class="bp-ba__tag bp-ba__tag--before">Before · first hi-fi</span><div class="bp-canvas"><div class="bp-grid"><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-dashboard.png" alt="First hi-fi home screen in yellow" loading="lazy" /></div><figcaption>Home</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-scanner.png" alt="First hi-fi scanner in yellow" loading="lazy" /></div><figcaption>Scanner</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-item.png" alt="First hi-fi item profile in yellow" loading="lazy" /></div><figcaption>Item</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/v1-hifi-notifications.png" alt="First hi-fi alerts in yellow" loading="lazy" /></div><figcaption>Alerts</figcaption></figure></div></div></div>
         <div class="bp-ba__row"><span class="bp-ba__tag bp-ba__tag--after">After testing · final</span><div class="bp-canvas"><div class="bp-grid"><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-home.png?v=2" alt="Final home screen" loading="lazy" /></div><figcaption>Home</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-scanner.png?v=2" alt="Final scanner" loading="lazy" /></div><figcaption>Scanner</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-manual.png?v=2" alt="Final item and update screen" loading="lazy" /></div><figcaption>Item</figcaption></figure><figure class="bp-phone"><div class="bp-phone__frame"><img src="assets/inv-final-alcohol.png?v=2" alt="Final stock list with status" loading="lazy" /></div><figcaption>Stock list</figcaption></figure></div></div></div>
+      </div>
+    </section>
+
+    <!-- ACCESSIBILITY & EDGE CASES -->
+    <section class="bp-sec wrap">
+      <h2 class="bp-h reveal">Accessibility &amp; edge cases</h2>
+      <p class="bp-lead reveal">This was my first project, so I re-audited the final screens against WCAG 2.2 AA. The structure holds up; several colours and two buttons don’t. Here is what I found and how I’d fix it.</p>
+      <div class="bp-a11y reveal">
+        <div class="bp-table-wrap"><table class="bp-table"><caption>Contrast measured on the final hi-fi screens. WCAG AA needs 4.5:1 for normal text, 3:1 for large text.</caption><thead><tr><th scope="col">On screen</th><th scope="col">Contrast</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">“In stock” label</th><td>5.1:1</td><td><span class="ok">✓ Pass</span></td></tr><tr><th scope="row">“Point camera at barcode”</th><td>5.3:1</td><td><span class="ok">✓ Pass</span></td></tr><tr><th scope="row">“Welcome” heading, white on purple (large text)</th><td>4.0:1</td><td><span class="ok">✓ Pass</span></td></tr><tr><th scope="row">“Out of stock” label</th><td>4.1:1</td><td><span class="fix">✗ Fix:</span> darker red #B00E0E (5.6:1)</td></tr><tr><th scope="row">“Vendors” label</th><td>3.5:1</td><td><span class="fix">✗ Fix:</span> deeper purple #5B3FB8 (6.2:1)</td></tr><tr><th scope="row">“Scan your item” button</th><td>2.5:1</td><td><span class="fix">✗ Fix:</span> white on #5B3FB8 (7.4:1)</td></tr><tr><th scope="row">“Low stock” label</th><td>2.2:1</td><td><span class="fix">✗ Fix:</span> dark amber #8A5A00 (5.5:1)</td></tr><tr><th scope="row">Low-stock count</th><td>1.5:1</td><td><span class="fix">✗ Fix:</span> dark amber #8A5A00 (5.5:1)</td></tr><tr><th scope="row">Manual entry placeholder</th><td>1.8:1</td><td><span class="fix">✗ Fix:</span> #6E6E6E (4.9:1)</td></tr></tbody></table></div>
+        <div class="bp-a11y__lists"><div class="bp-a11y__list"><h3>Mid-shift, one hand</h3><ul><li>Scan sits in the middle of the bottom bar, in thumb reach on every screen.</li><li>Manual barcode entry sits right under the camera, for labels that won’t scan.</li><li>Stock states use a word and an icon, never colour alone.</li><li>Stock tiles are about 150 × 96 pt, easy to hit in a hurry.</li><li>A back button on every screen.</li></ul></div><div class="bp-a11y__list"><h3>Errors and alerts</h3><ul><li>Every scan asks to confirm; “no” goes straight back to rescanning.</li><li>Low stock triggers an alert that asks whether to add the item to the order list.</li></ul></div><div class="bp-a11y__list"><h3>Still to fix</h3><ul><li>“Scan your item” is about 32 pt tall and “Review inventory” about 24 pt; both should be at least 44 pt.</li><li>The bottom bar is icons only; it needs text labels.</li></ul></div></div>
       </div>
     </section>
 
@@ -196,6 +222,6 @@
 
   <script src="main.js?v=3"></script>
   <script src="zoom.js" defer></script>
-  <script src="assistant.js?v=3" defer></script>
+  <script src="assistant.js?v=4" defer></script>
 </body>
 </html>

@@ -4,18 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Garima Shrestha — UX Design Portfolio</title>
-  <meta name="description" content="UX designer. Case studies covering research, flows, prototypes, usability testing and shipped front-end, plus art and photography." />
+  <meta name="description" content="UX/UI and product designer who designs and builds tools people use every week. Case studies with research, usability testing and shipped front-end." />
   <meta name="theme-color" content="#0C45B0" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Garima Shrestha" />
   <meta property="og:title" content="Garima Shrestha — UX &amp; Digital Designer" />
-  <meta property="og:description" content="UX designer. Case studies covering research, flows, prototypes, usability testing and shipped front-end, plus art and photography." />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:description" content="UX/UI and product designer who designs and builds tools people use every week. Case studies with research, usability testing and shipped front-end." />
+  <meta property="og:image" content="https://gaaarima.github.io/portfolio_2026/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Garima Shrestha, UX/UI and product designer: I design and build tools people use every week." />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
-  <link rel="stylesheet" href="home.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="home.css?v=12" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" media="(prefers-color-scheme: light)" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64-white.png" media="(prefers-color-scheme: dark)" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -41,34 +45,39 @@
       <span class="home-hero__diamond" aria-hidden="true"></span>
       <span class="home-hero__diamond home-hero__diamond--br" aria-hidden="true"></span>
       <div class="wrap">
-      <h1 class="display reveal" data-delay="1" style="margin-top:1.2rem;">Portfolio <em>2026</em></h1>
-      <div class="home-hero__cta reveal" data-delay="2">
+      <p class="home-hero__kicker">Portfolio 2026</p>
+      <h1 class="display">Garima <em>Shrestha</em></h1>
+      <p class="home-hero__lede">I design and build tools people use every week.</p>
+      <p class="home-hero__meta">UX/UI and product designer <span aria-hidden="true">·</span> Bay Area, open to relocating <span aria-hidden="true">·</span> Available from spring 2027</p>
+      <div class="home-hero__cta">
         <a href="#work" class="btn btn--light">See my work <span class="arrow">↓</span></a>
         <a href="contact.html" class="btn btn--glass">Let’s talk</a>
       </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="wrap home-about" id="about">
-      <div class="about-grid">
-        <div class="cs-body reveal">
-          <h2>About</h2>
-          <p class="home-about__lead">Hi, I’m Garima. I design and build clear, human-centred digital products.</p>
-          <p>My path started outside design. Years in fine jewelry and restaurant management taught me to watch how people really work, and that is where every project still begins.</p>
-          <p>Today I turn messy everyday tasks into clear flows, then build the front end myself so the design ships as intended. I'm finishing a Bachelor's in Web &amp; Digital Design (4.0 GPA) and hold the Google UX Design Certificate.</p>
-          <a href="about.html" class="link-underline home-about__more">More about me →</a>
-        </div>
-        <div class="reveal" data-delay="1">
-          <img class="portrait home-about__img" src="assets/garima.jpg" width="1100" height="1429" alt="Portrait of Garima Shrestha in a white shirt with arms crossed, smiling." loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <!-- WORK -->
+    <!-- SELECTED WORK -->
     <section class="wrap home-work" id="work">
       <div class="home-work__head reveal"><h2>Featured works</h2><a href="work.html" class="link-underline">All projects</a></div>
       <div class="tiles">
+        <a href="pints-of-joy.html" data-tags="ux web" class="tile tile--feature reveal">
+          <div class="tile__img"><img src="assets/home-pints.png?v=1" alt="Pints of Joy stock dashboard and sign-in screen" /></div>
+          <div class="tile__body">
+            <span class="tile__kicker">Web app · Real client · Live</span>
+            <div class="tile__title">Pints of Joy</div>
+            <p class="tile__desc">An ice-cream business planned its week in a hand-typed spreadsheet. I designed the app that now runs that week: one factory, three stores, seven connected workflows.</p>
+            <span class="tile__more">Read case study <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a href="inventory-app.html" data-tags="ux mobile" class="tile reveal">
+          <div class="tile__img"><img src="assets/home-inventory.png?v=1" alt="Inventory App home and scanner screens on two phones" loading="lazy" /></div>
+          <div class="tile__body">
+            <span class="tile__kicker">Mobile app · Google UX capstone</span>
+            <div class="tile__title">Inventory App</div>
+            <p class="tile__desc">A scan-to-count stock app for restaurant managers, shaped by two rounds of usability testing.</p>
+            <span class="tile__more">Read case study <span class="arrow">→</span></span>
+          </div>
+        </a>
         <a href="nwgnca.html" data-tags="ux web" class="tile reveal">
           <div class="tile__img"><img src="assets/home-nwgnca.png?v=3" alt="NWGN-CA website on desktop and phone" loading="lazy" /></div>
           <div class="tile__body">
@@ -87,15 +96,6 @@
             <span class="tile__more">Read case study <span class="arrow">→</span></span>
           </div>
         </a>
-        <a href="pints-of-joy.html" data-tags="ux web" class="tile reveal">
-          <div class="tile__img"><img src="assets/home-pints.png?v=1" alt="Pints of Joy stock dashboard and sign-in screen" loading="lazy" /></div>
-          <div class="tile__body">
-            <span class="tile__kicker">Web app · Real client</span>
-            <div class="tile__title">Pints of Joy</div>
-            <p class="tile__desc">A weekly Excel routine rebuilt as a live operations app for an ice-cream business.</p>
-            <span class="tile__more">Read case study <span class="arrow">→</span></span>
-          </div>
-        </a>
       </div>
       <div class="home-work__foot reveal">
         <a href="work.html" class="btn">View full work <span class="arrow">→</span></a>
@@ -103,6 +103,22 @@
     </section>
 
 
+
+    <!-- ABOUT -->
+    <section class="wrap home-about" id="about">
+      <div class="about-grid">
+        <div class="cs-body reveal">
+          <h2>About</h2>
+          <p class="home-about__lead">Hi, I’m Garima. I design and build clear, human-centred digital products.</p>
+          <p>My path started outside design. Years in fine jewelry and restaurant management taught me to watch how people really work, and that is where every project still begins.</p>
+          <p>Today I turn messy everyday tasks into clear flows, then build the front end myself so the design ships as intended. I'm finishing a Bachelor's in Web &amp; Digital Design (4.0 GPA) and hold the Google UX Design Certificate.</p>
+          <a href="about.html" class="link-underline home-about__more">More about me →</a>
+        </div>
+        <div class="reveal" data-delay="1">
+          <img class="portrait home-about__img" src="assets/garima.jpg" width="1100" height="1429" alt="Portrait of Garima Shrestha in a white shirt with arms crossed, smiling." loading="lazy" />
+        </div>
+      </div>
+    </section>
 
     <!-- CLOSING -->
     <section class="home-cta wrap">
@@ -122,11 +138,13 @@
         <a href="contact.html" class="link-underline">Contact</a>
         <a href="mailto:gaaarima11@gmail.com" class="link-underline">Email</a>
         <a href="work.html" class="link-underline">Works</a>
+        <a href="https://www.linkedin.com/in/shresthagarima" class="link-underline" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/gaaarima" class="link-underline" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>
 
   <script src="main.js?v=3"></script>
-  <script src="assistant.js?v=3" defer></script>
+  <script src="assistant.js?v=4" defer></script>
 </body>
 </html>
