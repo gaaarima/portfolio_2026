@@ -106,6 +106,9 @@ body.home::before { content: ""; display: block; position: fixed; inset: 0; z-in
   .home-hero__motion { top: auto; bottom: 1rem; left: 1rem; right: auto; }
 }
 @media (max-width: 560px) { .home-hero { padding-bottom: 14rem; } }
+.foot-credit { margin-top: .4rem; }
+.foot-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.foot-credit a:hover { color: #fff; }
 /* Featured works: whole images, never cropped, text below */
 .home-work .tile__img { aspect-ratio: 4 / 3; background: #EEF1F7; padding: clamp(.9rem, 2vw, 1.4rem); }
 .home-work .tile__img img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
