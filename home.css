@@ -59,6 +59,7 @@ body.home::before { content: ""; display: block; position: fixed; inset: 0; z-in
 /* ---------- Gallery: art, photography, digital design ---------- */
 .gallery { padding-block: clamp(3rem, 7vw, 6rem); display: grid; gap: clamp(2.6rem, 6vw, 4.5rem); }
 .gallery__h { font-family: var(--display); font-weight: 400; font-size: clamp(1.6rem, 3vw, 2.4rem); letter-spacing: -.02em; margin: 0 0 1.2rem; }
+.gallery__num { margin-right: .7rem; font-size: .55em; vertical-align: .35em; }
 .gallery__intro { max-width: 62ch; margin: -.4rem 0 1.4rem; font-size: 1.02rem; line-height: 1.6; }
 .g-row { display: flex; gap: clamp(.6rem, 1.4vw, 1.1rem); align-items: flex-end; }
 .g-row + .g-row { margin-top: clamp(.6rem, 1.4vw, 1.1rem); }
