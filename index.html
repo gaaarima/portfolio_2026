@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=8" />
-  <link rel="stylesheet" href="home.css?v=12" />
+  <link rel="stylesheet" href="home.css?v=20" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" media="(prefers-color-scheme: light)" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64-white.png" media="(prefers-color-scheme: dark)" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -44,6 +44,13 @@
     <section class="home-hero">
       <span class="home-hero__diamond" aria-hidden="true"></span>
       <span class="home-hero__diamond home-hero__diamond--br" aria-hidden="true"></span>
+      <div class="home-hero__media" aria-hidden="true">
+        <video class="home-hero__video" muted playsinline preload="none" poster="assets/video/hero-flow-poster.jpg?v=2" data-src="assets/video/hero-flow.mp4" data-src-small="assets/video/hero-flow-720.mp4"></video>
+      </div>
+      <button class="home-hero__motion" type="button" aria-label="Pause background animation" hidden>
+        <svg class="i-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg>
+        <svg class="i-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5v11a1 1 0 0 0 1.5.86l9-5.5a1 1 0 0 0 0-1.72l-9-5.5A1 1 0 0 0 4 2.5z" fill="currentColor"/></svg>
+      </button>
       <div class="wrap">
       <p class="home-hero__kicker">Portfolio 2026</p>
       <h1 class="display">Garima <em>Shrestha</em></h1>
@@ -144,7 +151,7 @@
     </div>
   </footer>
 
-  <script src="main.js?v=3"></script>
+  <script src="main.js?v=5"></script>
   <script src="assistant.js?v=4" defer></script>
 </body>
 </html>

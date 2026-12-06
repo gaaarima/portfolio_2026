@@ -201,3 +201,44 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw); else window.addEventListener("load", draw);
   draw();
 })();
+
+// Home hero video: a lighter file on narrow screens, starts paused for reduced motion or data saver,
+// fades into the cobalt before each restart (the clip isn't a seamless loop), pauses when scrolled away.
+(function () {
+  var video = document.querySelector(".home-hero__video");
+  var btn = document.querySelector(".home-hero__motion");
+  if (!video || !btn) return;
+  var narrow = window.matchMedia("(max-width: 899px)").matches;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var saveData = navigator.connection && navigator.connection.saveData;
+  var paused = reduce.matches || !!saveData;
+  var inView = true;
+
+  function setButton() {
+    btn.classList.toggle("is-paused", paused);
+    btn.setAttribute("aria-label", paused ? "Play background animation" : "Pause background animation");
+  }
+  function sync() {
+    btn.hidden = false;
+    if (paused || !inView) { video.pause(); return; }
+    if (!video.getAttribute("src")) video.setAttribute("src", narrow ? video.dataset.srcSmall : video.dataset.src);
+    var p = video.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+
+  btn.addEventListener("click", function () { paused = !paused; setButton(); sync(); });
+  video.addEventListener("timeupdate", function () {
+    if (video.duration && video.duration - video.currentTime < 1.3) video.classList.add("is-fading");
+  });
+  video.addEventListener("ended", function () {
+    video.currentTime = 0;
+    sync();
+    setTimeout(function () { video.classList.remove("is-fading"); }, 60);
+  });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) { inView = entries[0].isIntersecting; sync(); })
+      .observe(video.closest(".home-hero"));
+  }
+  setButton();
+  sync();
+})();
