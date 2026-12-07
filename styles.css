@@ -887,3 +887,8 @@ h1, h2, .display, .cs-title { color: var(--ink); }
 
 /* The crimson period never sits on cobalt: on blue surfaces it turns white */
 .site-foot .accent, .home-hero .accent { color: #fff; -webkit-text-fill-color: #fff; }
+
+/* About: the intro line and the story under it read as one block, so they sit closer than two sections would
+   (more than paragraph spacing, far less than a section break) */
+.about-intro { padding-bottom: 0; }
+.about-intro + .section--tight { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
