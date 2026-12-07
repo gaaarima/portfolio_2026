@@ -895,7 +895,7 @@ h1, h2, .display, .cs-title { color: var(--ink); }
 .about-intro .cs-title { max-width: none; }
 .about-intro .lead { max-width: 36ch; text-wrap: balance; }
 .about-intro__story { margin-top: clamp(2rem, 3.5vw, 3rem); max-width: 60ch; }
-.about-intro__photo { margin-top: 1.2rem; }
+.about-intro__photo { align-self: end; }   /* photo ends where the last paragraph ends */
 .about-intro .portrait { max-height: min(80vh, calc(100svh - 9rem)); object-position: top center; }
 @media (max-width: 900px) {
   .about-intro .about-grid { grid-template-columns: 1fr; }
