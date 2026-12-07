@@ -888,7 +888,17 @@ h1, h2, .display, .cs-title { color: var(--ink); }
 /* The crimson period never sits on cobalt: on blue surfaces it turns white */
 .site-foot .accent, .home-hero .accent { color: #fff; -webkit-text-fill-color: #fff; }
 
-/* About: the intro line and the story under it read as one block, so they sit closer than two sections would
-   (more than paragraph spacing, far less than a section break) */
-.about-intro { padding-bottom: 0; }
-.about-intro + .section--tight { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
+/* About: heading, intro line and story sit in one column with the portrait beside them,
+   so the photo shows in the first screen instead of below the fold */
+.about-intro { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.about-intro .about-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: start; }
+.about-intro .cs-title { max-width: none; }
+.about-intro .lead { max-width: 36ch; text-wrap: balance; }
+.about-intro__story { margin-top: clamp(2rem, 3.5vw, 3rem); max-width: 60ch; }
+.about-intro__photo { margin-top: 1.2rem; }
+.about-intro .portrait { max-height: min(80vh, calc(100svh - 9rem)); object-position: top center; }
+@media (max-width: 900px) {
+  .about-intro .about-grid { grid-template-columns: 1fr; }
+  .about-intro__photo { margin-top: 0; }
+  .about-intro .portrait { max-height: 70vh; }
+}
